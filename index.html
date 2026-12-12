@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <h1>Weather Dashboard</h1>
+
+    <!-- this is a search box section -->
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city name (e.g., Mumbai, London)..." />
+      <button id="search-btn">Search</button>
+    </div>
+
+    <!-- Loading & Error Feedback -->
+    <div id="status-msg" class="status-msg"></div>
+
+    <!-- Dynamic Weather Display -->
+    <div id="weather-card" class="weather-card">
+      <div class="city-name" id="city-name">--</div>
+      <div class="condition-text" id="condition-text">--</div>
+      <div class="temp-display" id="temp-display">--°C</div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <span>Feels Like</span>
+          <strong id="feels-like">--°C</strong>
+        </div>
+        <div class="detail-item">
+          <span>Humidity</span>
+          <strong id="humidity">--%</strong>
+        </div>
+        <div class="detail-item">
+          <span>Air Speed</span>
+          <strong id="wind-speed">-- km/h</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
